@@ -1,4 +1,3 @@
-Mohamed Belhouna: A Football Coach Shaping Future Stars
 
 
         Mohamed Belhouna, an accomplished football coach with a decade-long playing career, has emerged as a driving force behind the development of young talents in the realm of football. Having learned from talented coaches at two Premier League academies, Belhouna's journey has taken him from being a player assistant coach to working with renowned football clubs such as Burnham FC, FC Brighton, and most recently, Portsmouth. With a passion for nurturing young players, Belhouna's impact on the sport is significant and enduring.
